@@ -1,0 +1,1 @@
+**Touts les droits sont réservés © cash register by Kais Doss 2021**
